@@ -1,8 +1,8 @@
 var searchData=
 [
-  ['unsolicited_20gateway_20disconnection_0',['unsolicited gateway disconnection',['../index.html#doc_cc_mqttsn_client_callbacks_gateway_disconnect',1,'Reporting Unsolicited Gateway Disconnection'],['../index.html#doc_cc_mqttsn_client_unsolicited_disconnect',1,'Unsolicited Gateway Disconnection']]],
+  ['unsolicited_20gateway_20disconnection_0',['Unsolicited Gateway Disconnection',['../index.html#doc_cc_mqttsn_client_callbacks_gateway_disconnect',1,'Reporting Unsolicited Gateway Disconnection'],['../index.html#doc_cc_mqttsn_client_unsolicited_disconnect',1,'Unsolicited Gateway Disconnection']]],
   ['unsubscribe_20configuration_1',['Unsubscribe Configuration',['../index.html#doc_cc_mqttsn_client_unsubscribe_config',1,'']]],
-  ['unsubscribe_20operation_2',['unsubscribe operation',['../index.html#doc_cc_mqttsn_client_unsubscribe_cancel',1,'Cancel the &quot;Unsubscribe&quot; Operation.'],['../index.html#doc_cc_mqttsn_client_unsubscribe_prepare',1,'Preparing &quot;Unsubscribe&quot; Operation.']]],
+  ['unsubscribe_20operation_2',['Unsubscribe Operation',['../index.html#doc_cc_mqttsn_client_unsubscribe_cancel',1,'Cancel the &quot;Unsubscribe&quot; Operation.'],['../index.html#doc_cc_mqttsn_client_unsubscribe_prepare',1,'Preparing &quot;Unsubscribe&quot; Operation.']]],
   ['unsubscribe_20operation_20data_20types_20and_20functions_3',['&quot;Unsubscribe Operation Data Types and Functions&quot;',['../group__unsubscribe.html',1,'']]],
   ['unsubscribe_20operation_20preparation_4',['Simplifying the &quot;Unsubscribe&quot; Operation Preparation.',['../index.html#doc_cc_mqttsn_client_unsubscribe_simplify',1,'']]],
   ['unsubscribe_20retry_20count_5',['Configuring &quot;Unsubscribe&quot; Retry Count',['../index.html#doc_cc_mqttsn_client_unsubscribe_retry_count',1,'']]],
